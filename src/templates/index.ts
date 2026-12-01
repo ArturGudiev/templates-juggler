@@ -38,6 +38,7 @@ import NEXTJS_TEMPLATES from "./frontend/nextjs/nextjs-templates.templates.js"
 import REACT_TEMPLATES from "./js/react.templates.js"
 import SPRING_BOOT_TEMPLATES from "./backend/java/spring-boot.templates.js"
 import LINEAR_REGRESSION_TEMPLATES from "./ai/linear-regression.templates.js"
+import PANDAS_TEMPLATES from "./ai/pandas.templates.js"
 
 export const TEMPLATES_ROOT_SET: {[key: string]: Template[]} = {
     'Angular': ANGULAR_TEMPLATES,
@@ -82,6 +83,11 @@ export const TEMPLATES_ROOT_NODE: TemplateNode = {
                     name: 'Linear Regression',
                     templates: LINEAR_REGRESSION_TEMPLATES,
                     aliases: ['linear-regression', 'linreg'],
+                },
+                {
+                    name: 'Pandas',
+                    templates: PANDAS_TEMPLATES,
+                    aliases: ['pandas', 'pd'],
                 },
             ],
         },
